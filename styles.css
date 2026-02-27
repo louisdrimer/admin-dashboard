@@ -1,3 +1,7 @@
+:root * {
+    margin: 0;
+}
+
 .dashboard {
     display: grid;
     grid-template-columns: 300px calc(100% - 300px);
