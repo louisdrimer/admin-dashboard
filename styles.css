@@ -40,6 +40,8 @@
 
 .projects-cards > li {
     background-color: white;
+    border-radius: 5px;
+    border-left: solid rgb(255, 196, 86) 8px;
 }
 
 .announcements-trending {
@@ -57,4 +59,5 @@
 .announcements,
 .trending {
     background-color: white;
+    border-radius: 5px;
 }
