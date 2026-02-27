@@ -19,4 +19,24 @@
 
 .content {
     background-color: rgb(231, 234, 241);
+
+    display: grid;
+    grid-template-columns: 5fr 2fr;
+}
+
+.projects {
+    margin: 20px;
+}
+
+.projects-cards {
+    margin-left: -40px;
+    list-style-type: none;
+    min-height: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.projects-cards > li {
+    background-color: white;
 }
