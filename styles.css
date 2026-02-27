@@ -3,6 +3,18 @@
     line-height: 1.5rem;
 }
 
+li svg {
+    height: 1.6rem;
+    fill: white;
+    transform: translate(-20px, 4px);
+}
+
+h1 svg {
+    height: 2.8rem;
+    fill: white;
+    transform: translate(-10px, 4px);
+}
+
 h1,
 h2,
 li {
@@ -33,13 +45,14 @@ p {
 
 .sidebar h1 {
     margin-bottom: 48px;
+    /* margin-left: 5px; */
 }
 
 .sidebar li {
     list-style-type: none;
     font-size: 1.4rem;
     line-height: 1.8;
-    margin-left: -40px;
+    margin-left: -20px;
 }
 
 .sidebar .communities {
