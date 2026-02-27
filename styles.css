@@ -1,12 +1,17 @@
 :root * {
     margin: 0;
+    line-height: 1.5rem;
 }
 
 h1,
-h2,
-p {
+h2 {
     font-family: "Roboto";
     font-weight: 600;
+}
+
+p {
+    font-family: "Roboto";
+    font-weight: 400;
 }
 
 .dashboard {
@@ -32,6 +37,10 @@ p {
     grid-template-columns: 5fr 2fr;
 }
 
+.content > * > h1 {
+    margin-bottom: 1rem;
+}
+
 .projects {
     margin: 20px;
 }
@@ -49,6 +58,12 @@ p {
     background-color: white;
     border-radius: 5px;
     border-left: solid rgb(255, 196, 86) 8px;
+    padding: 40px 30px;
+    box-shadow: 5px 5px 5px rgb(207, 209, 214);
+}
+
+.projects-cards h2 {
+    margin-bottom: 0.5rem;
 }
 
 .announcements-trending {
@@ -67,4 +82,5 @@ p {
 .trending {
     background-color: white;
     border-radius: 5px;
+    box-shadow: 5px 5px 5px rgb(207, 209, 214);
 }
