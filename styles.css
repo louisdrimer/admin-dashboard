@@ -45,7 +45,6 @@ p {
 
 .sidebar h1 {
     margin-bottom: 48px;
-    /* margin-left: 5px; */
 }
 
 .sidebar li {
@@ -61,6 +60,9 @@ p {
 
 .header {
     grid-column: 2 / 3;
+
+    display: grid;
+    grid-template-rows: 1fr 1fr;
 }
 
 .content {
