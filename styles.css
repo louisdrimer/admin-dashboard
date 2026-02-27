@@ -2,6 +2,13 @@
     margin: 0;
 }
 
+h1,
+h2,
+p {
+    font-family: "Roboto";
+    font-weight: 600;
+}
+
 .dashboard {
     display: grid;
     grid-template-columns: 300px calc(100% - 300px);
