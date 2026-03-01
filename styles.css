@@ -69,11 +69,24 @@ p {
     grid-template-rows: 1fr 1fr;
 }
 
-.header .search-account-area {
+.search-account-area {
     display: grid;
-    grid-template-columns: 1fr 10fr 1fr 1fr 1fr;
+    grid-template-columns: 80px 1fr 70px 80px 220px;
     justify-content: space-between;
     align-items: center;
+}
+
+.search-icon {
+    margin-left: 38px;
+}
+
+.search-account-area .profile-logo {
+    height: 2.5rem;
+}
+
+.search-account-area .name {
+    font-size: 1.5rem;
+    margin-right: 50px;
 }
 
 .search-account-area input {
