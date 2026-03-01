@@ -3,6 +3,10 @@
     line-height: 1.5rem;
 }
 
+svg {
+    height: 1.6em;
+}
+
 li svg {
     height: 1.6rem;
     fill: white;
