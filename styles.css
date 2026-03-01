@@ -69,6 +69,21 @@ p {
     grid-template-rows: 1fr 1fr;
 }
 
+.header .search-account-area {
+    display: grid;
+    grid-template-columns: 1fr 10fr 1fr 1fr 1fr;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.search-account-area input {
+    width: 800px;
+    height: 2rem;
+    border-radius: 1rem;
+    border: none;
+    background-color: rgb(221, 230, 243);
+}
+
 .content {
     padding: 20px 20px 40px 0;
     background-color: rgb(231, 234, 241);
